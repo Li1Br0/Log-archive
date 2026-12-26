@@ -1,0 +1,2 @@
+update-alternatives 2026-12-20 10:19:18: run with --install /usr/sbin/iotop iotop /usr/sbin/iotop-py 50 --slave /usr/share/man/man8/iotop.8.gz iotop.8.gz /usr/share/man/man8/iotop-py.8.gz
+update-alternatives 2026-12-20 10:19:18: link group iotop updated to point to /usr/sbin/iotop-py

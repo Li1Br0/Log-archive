@@ -1,0 +1,39 @@
+2026-10-31 12:42:48.214998 INFO flavor_provider: Using default flavor: UbuntuFlavor.ubuntu
+2026-10-31 12:42:48.215687 INFO subiquity_server: Waiting server up to 90 seconds
+2026-10-31 12:42:48.391356 INFO subiquity_server: ApplicationState.RUNNING
+2026-10-31 12:42:48.391462 INFO subiquity_client: Opening socket to Endpoint(/run/subiquity/socket )
+2026-10-31 12:42:48.391988 DEBUG desktop: Disabling automounting
+2026-10-31 12:42:48.399575 DEBUG telemetry: Writing report to /var/log/installer/telemetry
+2026-10-31 12:42:48.399846 INFO subiquity_status: null => ApplicationStatus(state: ApplicationState.RUNNING, confirmingTty: , error: null, nonreportableError: null, cloudInitOk: true, interactive: false, echoSyslogId: subiquity_echo.3019, logSyslogId: subiquity_log.3019, eventSyslogId: subiquity_event.3019)
+2026-10-31 12:42:48.399913 DEBUG subiquity_client: POST http://localhost/meta/client_variant?variant=%22desktop%22
+2026-10-31 12:42:48.414888 DEBUG subiquity_client: ==> setVariant(Variant.DESKTOP) null
+2026-10-31 12:42:49.912828 DEBUG desktop: Disabling screen blanking
+2026-10-31 12:42:50.065197 DEBUG desktop: Disabling screensaver
+2026-10-31 12:42:50.181720 DEBUG desktop: Inhibiting Gnome session
+2026-10-31 12:42:50.340754 INFO subiquity_status: null => ApplicationStatus(state: ApplicationState.RUNNING, confirmingTty: , error: null, nonreportableError: null, cloudInitOk: true, interactive: false, echoSyslogId: subiquity_echo.3019, logSyslogId: subiquity_log.3019, eventSyslogId: subiquity_event.3019)
+2026-10-31 12:42:50.341059 INFO subiquity_status: null => ApplicationStatus(state: ApplicationState.RUNNING, confirmingTty: , error: null, nonreportableError: null, cloudInitOk: true, interactive: false, echoSyslogId: subiquity_echo.3019, logSyslogId: subiquity_log.3019, eventSyslogId: subiquity_event.3019)
+2026-10-31 12:42:50.341124 DEBUG subiquity_client: GET http://localhost/meta/interactive_sections
+2026-10-31 12:42:50.350494 DEBUG subiquity_client: ==> getInteractiveSections() null
+2026-10-31 12:42:50.427823 ERROR ubuntu_bootstrap: Unhandled exception
+	StateError: Bad state: Cannot use "ref" after the widget was disposed.
+#0      ConsumerStatefulElement._assertNotDisposed (package:flutter_riverpod/src/consumer.dart:550)
+#1      ConsumerStatefulElement.read (package:flutter_riverpod/src/consumer.dart:619)
+#2      _InstallWizard.build.<anonymous closure> (package:ubuntu_bootstrap/app/installer_wizard.dart:97)
+#3      _WizardBuilderState.initState.<anonymous closure>.<anonymous closure> (package:ubuntu_wizard/src/wizard_builder.dart:47)
+#4      WizardController._loadRoute (package:wizard_router/src/controller.dart:27)
+<asynchronous suspension>
+#5      WizardController.replace (package:wizard_router/src/controller.dart:189)
+<asynchronous suspension>
+
+2026-10-31 12:42:50.428103 DEBUG subiquity_client: GET http://localhost/meta/status
+2026-10-31 12:42:50.433616 INFO slides: No custom slides found, using default slides.
+2026-10-31 12:42:50.447207 DEBUG subiquity_client: ==> status() {"state": "RUNNING", "confirming_tty": "", "error": null, "nonreportable_error": null, "cloud_init_ok": true, "interactive": false, "echo_syslog_id": "subiquity_echo.3019", "log_syslog_id": "subiquity_log.3019", "event_syslog_id": "subiquity_event.3019"}
+2026-10-31 12:42:50.447357 INFO subiquity_client: state: null => RUNNING
+2026-10-31 12:42:50.528202 INFO subiquity_status: null => ApplicationStatus(state: ApplicationState.RUNNING, confirmingTty: , error: null, nonreportableError: null, cloudInitOk: true, interactive: false, echoSyslogId: subiquity_echo.3019, logSyslogId: subiquity_log.3019, eventSyslogId: subiquity_event.3019)
+2026-10-31 12:42:51.040058 INFO slides: No custom slides found, using default slides.
+2026-10-31 12:51:23.486796 INFO subiquity_status: RUNNING => ApplicationStatus(state: ApplicationState.UU_RUNNING, confirmingTty: , error: null, nonreportableError: null, cloudInitOk: true, interactive: false, echoSyslogId: subiquity_echo.3019, logSyslogId: subiquity_log.3019, eventSyslogId: subiquity_event.3019)
+2026-10-31 12:51:23.574226 INFO subiquity_status: RUNNING => ApplicationStatus(state: ApplicationState.UU_RUNNING, confirmingTty: , error: null, nonreportableError: null, cloudInitOk: true, interactive: false, echoSyslogId: subiquity_echo.3019, logSyslogId: subiquity_log.3019, eventSyslogId: subiquity_event.3019)
+2026-10-31 12:52:17.136999 INFO subiquity_status: UU_RUNNING => ApplicationStatus(state: ApplicationState.LATE_COMMANDS, confirmingTty: , error: null, nonreportableError: null, cloudInitOk: true, interactive: false, echoSyslogId: subiquity_echo.3019, logSyslogId: subiquity_log.3019, eventSyslogId: subiquity_event.3019)
+2026-10-31 12:52:17.137319 INFO subiquity_status: UU_RUNNING => ApplicationStatus(state: ApplicationState.LATE_COMMANDS, confirmingTty: , error: null, nonreportableError: null, cloudInitOk: true, interactive: false, echoSyslogId: subiquity_echo.3019, logSyslogId: subiquity_log.3019, eventSyslogId: subiquity_event.3019)
+2026-10-31 12:52:23.073589 INFO subiquity_status: LATE_COMMANDS => ApplicationStatus(state: ApplicationState.DONE, confirmingTty: , error: null, nonreportableError: null, cloudInitOk: true, interactive: false, echoSyslogId: subiquity_echo.3019, logSyslogId: subiquity_log.3019, eventSyslogId: subiquity_event.3019)
+2026-10-31 12:52:23.087957 INFO subiquity_status: LATE_COMMANDS => ApplicationStatus(state: ApplicationState.DONE, confirmingTty: , error: null, nonreportableError: null, cloudInitOk: true, interactive: false, echoSyslogId: subiquity_echo.3019, logSyslogId: subiquity_log.3019, eventSyslogId: subiquity_event.3019)

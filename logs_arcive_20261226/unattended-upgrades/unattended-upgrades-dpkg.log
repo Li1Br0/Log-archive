@@ -1,0 +1,424 @@
+Log started: 2026-12-03  18:32:34
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 154218 files and directories currently installed.)
+Preparing to unpack …/00-bpftool_7.8.0+7.3.0-11.12_amd64.deb…
+Unpacking bpftool (7.8.0+7.3.0-11.12) over (7.8.0+7.3.0-10.10)…
+Selecting previously unselected package linux-main-modules-zfs-7.3.0-11-generic.
+Preparing to unpack …/01-linux-main-modules-zfs-7.3.0-11-generic_7.3.0-11.12_amd64.deb…
+Unpacking linux-main-modules-zfs-7.3.0-11-generic (7.3.0-11.12)…
+Selecting previously unselected package linux-main-modules-v4l2loopback-7.3.0-11-generic.
+Preparing to unpack …/02-linux-main-modules-v4l2loopback-7.3.0-11-generic_7.3.0-11.12_amd64.deb…
+Unpacking linux-main-modules-v4l2loopback-7.3.0-11-generic (7.3.0-11.12)…
+Selecting previously unselected package linux-modules-7.3.0-11-generic.
+Preparing to unpack …/03-linux-modules-7.3.0-11-generic_7.3.0-11.12_amd64.deb…
+Unpacking linux-modules-7.3.0-11-generic (7.3.0-11.12)…
+Selecting previously unselected package linux-image-7.3.0-11-generic.
+Preparing to unpack …/04-linux-image-7.3.0-11-generic_7.3.0-11.12_amd64.deb…
+Unpacking linux-image-7.3.0-11-generic (7.3.0-11.12)…
+Preparing to unpack …/05-linux-generic-hwe-26.04_7.3.0-11.12_amd64.deb…
+Unpacking linux-generic-hwe-26.04 (7.3.0-11.12) over (7.3.0-10.10)…
+Preparing to unpack …/06-linux-image-generic-hwe-26.04_7.3.0-11.12_amd64.deb…
+Unpacking linux-image-generic-hwe-26.04 (7.3.0-11.12) over (7.3.0-10.10)…
+Selecting previously unselected package linux-headers-7.3.0-11.
+Preparing to unpack …/07-linux-headers-7.3.0-11_7.3.0-11.12_all.deb…
+Unpacking linux-headers-7.3.0-11 (7.3.0-11.12)…
+Selecting previously unselected package linux-headers-7.3.0-11-generic.
+Preparing to unpack …/08-linux-headers-7.3.0-11-generic_7.3.0-11.12_amd64.deb…
+Unpacking linux-headers-7.3.0-11-generic (7.3.0-11.12)…
+Preparing to unpack …/09-linux-headers-generic-hwe-26.04_7.3.0-11.12_amd64.deb…
+Unpacking linux-headers-generic-hwe-26.04 (7.3.0-11.12) over (7.3.0-10.10)…
+Preparing to unpack …/10-linux-libc-dev_7.3.0-11.12_amd64.deb…
+Unpacking linux-libc-dev:amd64 (7.3.0-11.12) over (7.3.0-10.10)…
+Preparing to unpack …/11-linux-perf_7.3.0-11.12_amd64.deb…
+Unpacking linux-perf (7.3.0-11.12) over (7.3.0-10.10)…
+Preparing to unpack …/12-linux-tools-common_7.3.0-11.12_all.deb…
+Unpacking linux-tools-common (7.3.0-11.12) over (7.3.0-10.10)…
+Selecting previously unselected package linux-tools-7.3.0-11.
+Preparing to unpack …/13-linux-tools-7.3.0-11_7.3.0-11.12_amd64.deb…
+Unpacking linux-tools-7.3.0-11 (7.3.0-11.12)…
+Selecting previously unselected package linux-tools-7.3.0-11-generic.
+Preparing to unpack …/14-linux-tools-7.3.0-11-generic_7.3.0-11.12_amd64.deb…
+Unpacking linux-tools-7.3.0-11-generic (7.3.0-11.12)…
+Setting up bpftool (7.8.0+7.3.0-11.12)…
+Setting up linux-libc-dev:amd64 (7.3.0-11.12)…
+Setting up linux-perf (7.3.0-11.12)…
+Setting up linux-tools-common (7.3.0-11.12)…
+Setting up linux-headers-7.3.0-11 (7.3.0-11.12)…
+Setting up linux-headers-7.3.0-11-generic (7.3.0-11.12)…
+Setting up linux-headers-generic-hwe-26.04 (7.3.0-11.12)…
+Setting up linux-tools-7.3.0-11 (7.3.0-11.12)…
+Setting up linux-tools-7.3.0-11-generic (7.3.0-11.12)…
+Setting up linux-image-7.3.0-11-generic (7.3.0-11.12)…
+I: /boot/vmlinuz is now a symlink to vmlinuz-7.3.0-11-generic
+I: /boot/initrd.img is now a symlink to initrd.img-7.3.0-11-generic
+Setting up linux-main-modules-zfs-7.3.0-11-generic (7.3.0-11.12)…
+Setting up linux-main-modules-v4l2loopback-7.3.0-11-generic (7.3.0-11.12)…
+Setting up linux-modules-7.3.0-11-generic (7.3.0-11.12)…
+Setting up linux-image-generic-hwe-26.04 (7.3.0-11.12)…
+Setting up linux-generic-hwe-26.04 (7.3.0-11.12)…
+Processing triggers for man-db (2.13.1-1build1)…
+Processing triggers for linux-image-7.3.0-11-generic (7.3.0-11.12)…
+/etc/kernel/postinst.d/dracut:
+dracut: Generating /boot/initrd.img-7.3.0-11-generic
+/etc/kernel/postinst.d/kdump-tools:
+kdump-tools: Generating /var/lib/kdump/initrd.img-7.3.0-11-generic (dracut)
+/etc/kernel/postinst.d/zz-update-grub:
+Sourcing file `/etc/default/grub'
+Sourcing file `/etc/default/grub.d/kdump-tools.cfg'
+Generating grub configuration file ...
+Found linux image: /boot/vmlinuz-7.3.0-11-generic
+Found initrd image: /boot/initrd.img-7.3.0-11-generic
+Found linux image: /boot/vmlinuz-7.3.0-10-generic
+Found initrd image: /boot/initrd.img-7.3.0-10-generic
+Warning: os-prober will not be executed to detect other bootable partitions.
+Systems on them will not be added to the GRUB boot configuration.
+Check GRUB_DISABLE_OS_PROBER documentation entry.
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+Log ended: 2026-12-03  18:34:33
+
+Log started: 2026-12-03  18:34:33
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195715 files and directories currently installed.)
+Preparing to unpack …/rsyslog_8.2608.0-4ubuntu3.1_amd64.deb…
+Unpacking rsyslog (8.2608.0-4ubuntu3.1) over (8.2608.0-4ubuntu3)…
+Setting up rsyslog (8.2608.0-4ubuntu3.1)…
+warn: The user `syslog' is already a member of `adm'.
+Processing triggers for man-db (2.13.1-1build1)…
+Log ended: 2026-12-03  18:34:39
+
+Log started: 2026-12-03  18:34:40
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195715 files and directories currently installed.)
+Preparing to unpack …/0-network-manager-tui_1.58.1-1ubuntu3.1_amd64.deb…
+Unpacking network-manager-tui (1.58.1-1ubuntu3.1) over (1.58.1-1ubuntu3)…
+Preparing to unpack …/1-network-manager-l10n_1.58.1-1ubuntu3.1_all.deb…
+Unpacking network-manager-l10n (1.58.1-1ubuntu3.1) over (1.58.1-1ubuntu3)…
+Preparing to unpack …/2-network-manager_1.58.1-1ubuntu3.1_amd64.deb…
+Unpacking network-manager (1.58.1-1ubuntu3.1) over (1.58.1-1ubuntu3)…
+Preparing to unpack …/3-libnm0_1.58.1-1ubuntu3.1_amd64.deb…
+Unpacking libnm0:amd64 (1.58.1-1ubuntu3.1) over (1.58.1-1ubuntu3)…
+Preparing to unpack …/4-gir1.2-nm-1.0_1.58.1-1ubuntu3.1_amd64.deb…
+Unpacking gir1.2-nm-1.0:amd64 (1.58.1-1ubuntu3.1) over (1.58.1-1ubuntu3)…
+Preparing to unpack …/5-network-manager-config-connectivity-ubuntu_1.58.1-1ubuntu3.1_all.deb…
+Unpacking network-manager-config-connectivity-ubuntu (1.58.1-1ubuntu3.1) over (1.58.1-1ubuntu3)…
+Setting up network-manager-l10n (1.58.1-1ubuntu3.1)…
+Setting up libnm0:amd64 (1.58.1-1ubuntu3.1)…
+Setting up gir1.2-nm-1.0:amd64 (1.58.1-1ubuntu3.1)…
+Setting up network-manager-tui (1.58.1-1ubuntu3.1)…
+Setting up network-manager (1.58.1-1ubuntu3.1)…
+Setting up network-manager-config-connectivity-ubuntu (1.58.1-1ubuntu3.1)…
+Processing triggers for dbus-broker (37-5ubuntu5)…
+Processing triggers for libc-bin (2.44-1ubuntu2)…
+Processing triggers for man-db (2.13.1-1build1)…
+Log ended: 2026-12-03  18:34:46
+
+Log started: 2026-12-03  18:34:46
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195715 files and directories currently installed.)
+Preparing to unpack …/libfreerdp-server3-3_3.33.1+dfsg-0ubuntu0.26.10.1_amd64.deb…
+Unpacking libfreerdp-server3-3:amd64 (3.33.1+dfsg-0ubuntu0.26.10.1) over (3.32.2+dfsg-0ubuntu0.26.10.1)…
+Preparing to unpack …/libfreerdp3-3_3.33.1+dfsg-0ubuntu0.26.10.1_amd64.deb…
+Unpacking libfreerdp3-3:amd64 (3.33.1+dfsg-0ubuntu0.26.10.1) over (3.32.2+dfsg-0ubuntu0.26.10.1)…
+Preparing to unpack …/libwinpr3-3_3.33.1+dfsg-0ubuntu0.26.10.1_amd64.deb…
+Unpacking libwinpr3-3:amd64 (3.33.1+dfsg-0ubuntu0.26.10.1) over (3.32.2+dfsg-0ubuntu0.26.10.1)…
+Setting up libwinpr3-3:amd64 (3.33.1+dfsg-0ubuntu0.26.10.1)…
+Setting up libfreerdp3-3:amd64 (3.33.1+dfsg-0ubuntu0.26.10.1)…
+Setting up libfreerdp-server3-3:amd64 (3.33.1+dfsg-0ubuntu0.26.10.1)…
+Processing triggers for man-db (2.13.1-1build1)…
+Processing triggers for libc-bin (2.44-1ubuntu2)…
+Log ended: 2026-12-03  18:34:49
+
+Log started: 2026-12-03  18:34:50
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195715 files and directories currently installed.)
+Preparing to unpack …/0-libgstreamer-plugins-base1.0-0_1.28.7-1ubuntu0.2_amd64.deb…
+Unpacking libgstreamer-plugins-base1.0-0:amd64 (1.28.7-1ubuntu0.2) over (1.28.7-1ubuntu0.1)…
+Preparing to unpack …/1-gstreamer1.0-alsa_1.28.7-1ubuntu0.2_amd64.deb…
+Unpacking gstreamer1.0-alsa:amd64 (1.28.7-1ubuntu0.2) over (1.28.7-1ubuntu0.1)…
+Preparing to unpack …/2-libgstreamer-gl1.0-0_1.28.7-1ubuntu0.2_amd64.deb…
+Unpacking libgstreamer-gl1.0-0:amd64 (1.28.7-1ubuntu0.2) over (1.28.7-1ubuntu0.1)…
+Preparing to unpack …/3-gstreamer1.0-gl_1.28.7-1ubuntu0.2_amd64.deb…
+Unpacking gstreamer1.0-gl:amd64 (1.28.7-1ubuntu0.2) over (1.28.7-1ubuntu0.1)…
+Preparing to unpack …/4-gstreamer1.0-plugins-base_1.28.7-1ubuntu0.2_amd64.deb…
+Unpacking gstreamer1.0-plugins-base:amd64 (1.28.7-1ubuntu0.2) over (1.28.7-1ubuntu0.1)…
+Preparing to unpack …/5-gstreamer1.0-plugins-base-apps_1.28.7-1ubuntu0.2_amd64.deb…
+Unpacking gstreamer1.0-plugins-base-apps (1.28.7-1ubuntu0.2) over (1.28.7-1ubuntu0.1)…
+Preparing to unpack …/6-gstreamer1.0-x_1.28.7-1ubuntu0.2_amd64.deb…
+Unpacking gstreamer1.0-x:amd64 (1.28.7-1ubuntu0.2) over (1.28.7-1ubuntu0.1)…
+Setting up libgstreamer-plugins-base1.0-0:amd64 (1.28.7-1ubuntu0.2)…
+Setting up libgstreamer-gl1.0-0:amd64 (1.28.7-1ubuntu0.2)…
+Setting up gstreamer1.0-plugins-base:amd64 (1.28.7-1ubuntu0.2)…
+Setting up gstreamer1.0-plugins-base-apps (1.28.7-1ubuntu0.2)…
+Setting up gstreamer1.0-gl:amd64 (1.28.7-1ubuntu0.2)…
+Setting up gstreamer1.0-x:amd64 (1.28.7-1ubuntu0.2)…
+Setting up gstreamer1.0-alsa:amd64 (1.28.7-1ubuntu0.2)…
+Processing triggers for man-db (2.13.1-1build1)…
+Processing triggers for libc-bin (2.44-1ubuntu2)…
+Log ended: 2026-12-03  18:34:54
+
+Log started: 2026-12-03  18:34:54
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195715 files and directories currently installed.)
+Preparing to unpack …/libxi6_2%3a1.8.2-2ubuntu0.26.10.1_amd64.deb…
+Unpacking libxi6:amd64 (2:1.8.2-2ubuntu0.26.10.1) over (2:1.8.2-2)…
+Setting up libxi6:amd64 (2:1.8.2-2ubuntu0.26.10.1)…
+Processing triggers for libc-bin (2.44-1ubuntu2)…
+Log ended: 2026-12-03  18:34:59
+
+Log started: 2026-12-03  18:35:00
+Preconfiguring packages ...
+Preconfiguring packages ...
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195715 files and directories currently installed.)
+Preparing to unpack …/libc-dev-bin_2.44-1ubuntu2.1_amd64.deb…
+Unpacking libc-dev-bin (2.44-1ubuntu2.1) over (2.44-1ubuntu2)…
+Preparing to unpack …/libc6-dev_2.44-1ubuntu2.1_amd64.deb…
+Unpacking libc6-dev:amd64 (2.44-1ubuntu2.1) over (2.44-1ubuntu2)…
+Preparing to unpack …/libc6-dbg_2.44-1ubuntu2.1_amd64.deb…
+Unpacking libc6-dbg:amd64 (2.44-1ubuntu2.1) over (2.44-1ubuntu2)…
+Preparing to unpack …/libc-gconv-modules-extra_2.44-1ubuntu2.1_amd64.deb…
+Unpacking libc-gconv-modules-extra:amd64 (2.44-1ubuntu2.1) over (2.44-1ubuntu2)…
+Setting up libc-gconv-modules-extra:amd64 (2.44-1ubuntu2.1)…
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195713 files and directories currently installed.)
+Preparing to unpack …/libc6_2.44-1ubuntu2.1_amd64.deb…
+Unpacking libc6:amd64 (2.44-1ubuntu2.1) over (2.44-1ubuntu2)…
+Setting up libc6:amd64 (2.44-1ubuntu2.1)…
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195713 files and directories currently installed.)
+Preparing to unpack …/libc-bin_2.44-1ubuntu2.1_amd64.deb…
+Unpacking libc-bin (2.44-1ubuntu2.1) over (2.44-1ubuntu2)…
+Setting up libc-bin (2.44-1ubuntu2.1)…
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195713 files and directories currently installed.)
+Preparing to unpack …/locales_2.44-1ubuntu2.1_all.deb…
+Unpacking locales (2.44-1ubuntu2.1) over (2.44-1ubuntu2)…
+Setting up locales (2.44-1ubuntu2.1)…
+Generating locales (this might take a while)...
+  en_AG.UTF-8... done
+  en_AU.UTF-8... done
+  en_BW.UTF-8... done
+  en_CA.UTF-8... done
+  en_DK.UTF-8... done
+  en_GB.UTF-8... done
+  en_HK.UTF-8... done
+  en_IE.UTF-8... done
+  en_IL.UTF-8... done
+  en_IN.UTF-8... done
+  en_NG.UTF-8... done
+  en_NZ.UTF-8... done
+  en_PH.UTF-8... done
+  en_SG.UTF-8... done
+  en_US.UTF-8... done
+  en_ZA.UTF-8... done
+  en_ZM.UTF-8... done
+  en_ZW.UTF-8... done
+Generation complete.
+Setting up libc6-dbg:amd64 (2.44-1ubuntu2.1)…
+Setting up libc-dev-bin (2.44-1ubuntu2.1)…
+Setting up libc6-dev:amd64 (2.44-1ubuntu2.1)…
+Processing triggers for man-db (2.13.1-1build1)…
+Processing triggers for systemd (261.3-0ubuntu3)…
+Log ended: 2026-12-03  18:35:49
+
+Log started: 2026-12-03  18:35:50
+Preconfiguring packages ...
+Preconfiguring packages ...
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195713 files and directories currently installed.)
+Preparing to unpack …/tzdata_2026f-0ubuntu0.26.10.1_all.deb…
+Unpacking tzdata (2026f-0ubuntu0.26.10.1) over (2026e-1ubuntu1)…
+Setting up tzdata (2026f-0ubuntu0.26.10.1)…
+
+Current default time zone: 'Etc/UTC'
+Local time is now:      Thu Dec  3 18:35:51 UTC 2026.
+Universal Time is now:  Thu Dec  3 18:35:51 UTC 2026.
+Run 'dpkg-reconfigure tzdata' if you wish to change it.
+
+Log ended: 2026-12-03  18:35:52
+
+Log started: 2026-12-03  18:35:53
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195713 files and directories currently installed.)
+Preparing to unpack …/libatopology2t64_1.2.16.1-1ubuntu0.1_amd64.deb…
+Unpacking libatopology2t64:amd64 (1.2.16.1-1ubuntu0.1) over (1.2.16.1-1)…
+Preparing to unpack …/libasound2t64_1.2.16.1-1ubuntu0.1_amd64.deb…
+Unpacking libasound2t64:amd64 (1.2.16.1-1ubuntu0.1) over (1.2.16.1-1)…
+Preparing to unpack …/libasound2-data_1.2.16.1-1ubuntu0.1_all.deb…
+Unpacking libasound2-data (1.2.16.1-1ubuntu0.1) over (1.2.16.1-1)…
+Setting up libasound2-data (1.2.16.1-1ubuntu0.1)…
+Setting up libasound2t64:amd64 (1.2.16.1-1ubuntu0.1)…
+Setting up libatopology2t64:amd64 (1.2.16.1-1ubuntu0.1)…
+Processing triggers for libc-bin (2.44-1ubuntu2.1)…
+Log ended: 2026-12-03  18:35:55
+
+Log started: 2026-12-03  18:35:56
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195713 files and directories currently installed.)
+Preparing to unpack …/librest-1.0-0_0.10.2-1ubuntu0.26.10.1_amd64.deb…
+Unpacking librest-1.0-0:amd64 (0.10.2-1ubuntu0.26.10.1) over (0.10.2-1)…
+Setting up librest-1.0-0:amd64 (0.10.2-1ubuntu0.26.10.1)…
+Processing triggers for libc-bin (2.44-1ubuntu2.1)…
+Log ended: 2026-12-03  18:35:58
+
+Log started: 2026-12-03  18:35:59
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195713 files and directories currently installed.)
+Preparing to unpack …/0-printer-driver-postscript-hp_3.24.4+dfsg0-0ubuntu10.3_amd64.deb…
+Unpacking printer-driver-postscript-hp (3.24.4+dfsg0-0ubuntu10.3) over (3.24.4+dfsg0-0ubuntu10.2)…
+Preparing to unpack …/1-libsane-hpaio_3.24.4+dfsg0-0ubuntu10.3_amd64.deb…
+Adding “diversion of /lib/udev/rules.d/56-hpmud.rules to /lib/udev/rules.d/56-hpmud.rules.usr-is-merged by usr-is-merged”
+Unpacking libsane-hpaio:amd64 (3.24.4+dfsg0-0ubuntu10.3) over (3.24.4+dfsg0-0ubuntu10.2)…
+Preparing to unpack …/2-hplip_3.24.4+dfsg0-0ubuntu10.3_amd64.deb…
+Unpacking hplip (3.24.4+dfsg0-0ubuntu10.3) over (3.24.4+dfsg0-0ubuntu10.2)…
+Preparing to unpack …/3-libhpmud0_3.24.4+dfsg0-0ubuntu10.3_amd64.deb…
+Unpacking libhpmud0:amd64 (3.24.4+dfsg0-0ubuntu10.3) over (3.24.4+dfsg0-0ubuntu10.2)…
+Preparing to unpack …/4-hplip-data_3.24.4+dfsg0-0ubuntu10.3_all.deb…
+Unpacking hplip-data (3.24.4+dfsg0-0ubuntu10.3) over (3.24.4+dfsg0-0ubuntu10.2)…
+Preparing to unpack …/5-printer-driver-hpcups_3.24.4+dfsg0-0ubuntu10.3_amd64.deb…
+Unpacking printer-driver-hpcups (3.24.4+dfsg0-0ubuntu10.3) over (3.24.4+dfsg0-0ubuntu10.2)…
+Setting up hplip-data (3.24.4+dfsg0-0ubuntu10.3)…
+/usr/share/hplip/pcard/photocard.py:329: SyntaxWarning: 'return' in a 'finally' block
+  return df
+/usr/share/hplip/pcard/photocard.py:388: SyntaxWarning: 'return' in a 'finally' block
+  return total
+/usr/share/hplip/pcard/photocard.py:415: SyntaxWarning: 'return' in a 'finally' block
+  return (total, delta)
+/usr/share/hplip/pcard/photocard.py:454: SyntaxWarning: 'return' in a 'finally' block
+  return (total, delta)
+/usr/share/hplip/pcard/photocard.py:465: SyntaxWarning: 'return' in a 'finally' block
+  return total
+/usr/share/hplip/pcard/photocard.py:601: SyntaxWarning: 'return' in a 'finally' block
+  return r
+/usr/share/hplip/pcard/photocard.py:655: SyntaxWarning: 'return' in a 'finally' block
+  return dir_tree
+/usr/share/hplip/pcard/photocard.py:692: SyntaxWarning: 'return' in a 'finally' block
+  return exif_info
+/usr/share/hplip/pcard/photocard.py:713: SyntaxWarning: 'return' in a 'finally' block
+  return exif_info
+/usr/share/hplip/pcard/photocard.py:723: SyntaxWarning: 'return' in a 'finally' block
+  return data
+/usr/share/hplip/prnt/cups.py:699: SyntaxWarning: 'return' in a 'finally' block
+  return fax_ppd,expected_fax_ppd_name, nick
+/usr/share/hplip/ui5/faxsetupdialog.py:287: SyntaxWarning: 'return' in a 'finally' block
+  return retn
+/usr/share/hplip/ui5/faxsetupdialog.py:323: SyntaxWarning: 'return' in a 'finally' block
+  return retn
+Setting up printer-driver-postscript-hp (3.24.4+dfsg0-0ubuntu10.3)…
+Setting up libhpmud0:amd64 (3.24.4+dfsg0-0ubuntu10.3)…
+Setting up libsane-hpaio:amd64 (3.24.4+dfsg0-0ubuntu10.3)…
+Removing “diversion of /lib/udev/rules.d/56-hpmud.rules to /lib/udev/rules.d/56-hpmud.rules.usr-is-merged by usr-is-merged”
+Setting up printer-driver-hpcups (3.24.4+dfsg0-0ubuntu10.3)…
+Setting up hplip (3.24.4+dfsg0-0ubuntu10.3)…
+Creating/updating hplip user account...
+Processing triggers for libc-bin (2.44-1ubuntu2.1)…
+Processing triggers for man-db (2.13.1-1build1)…
+Processing triggers for cups (2.4.16-1ubuntu3)…
+Log ended: 2026-12-03  18:36:09
+
+Log started: 2026-12-03  18:36:10
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195713 files and directories currently installed.)
+Preparing to unpack …/python3-oauthlib_3.3.1-2ubuntu0.1_all.deb…
+Unpacking python3-oauthlib (3.3.1-2ubuntu0.1) over (3.3.1-2)…
+Setting up python3-oauthlib (3.3.1-2ubuntu0.1)…
+Log ended: 2026-12-03  18:36:13
+
+Log started: 2026-12-03  18:36:13
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195713 files and directories currently installed.)
+Preparing to unpack …/libxrender1_1%3a0.9.12-1ubuntu0.26.10.1_amd64.deb…
+Unpacking libxrender1:amd64 (1:0.9.12-1ubuntu0.26.10.1) over (1:0.9.12-1build1)…
+Setting up libxrender1:amd64 (1:0.9.12-1ubuntu0.26.10.1)…
+Processing triggers for libc-bin (2.44-1ubuntu2.1)…
+Log ended: 2026-12-03  18:36:15
+
+Log started: 2026-12-03  18:36:16
+Preconfiguring packages ...
+Preconfiguring packages ...
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195713 files and directories currently installed.)
+Preparing to unpack …/ca-certificates_20261130ubuntu0.26.10.1_all.deb…
+Unpacking ca-certificates (20261130ubuntu0.26.10.1) over (20260816ubuntu0.26.10.2)…
+Setting up ca-certificates (20261130ubuntu0.26.10.1)…
+Updating certificates in /etc/ssl/certs...
+rehash: warning: skipping ca-certificates.crt, it does not contain exactly one certificate or CRL
+0 added, 8 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+Processing triggers for man-db (2.13.1-1build1)…
+Log ended: 2026-12-03  18:36:23
+
+Log started: 2026-12-03  18:36:23
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195705 files and directories currently installed.)
+Preparing to unpack …/libsasl2-modules-db_2.1.28+dfsg1-11ubuntu2.1_amd64.deb…
+Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg1-11ubuntu2.1) over (2.1.28+dfsg1-11ubuntu2)…
+Preparing to unpack …/libsasl2-2_2.1.28+dfsg1-11ubuntu2.1_amd64.deb…
+Unpacking libsasl2-2:amd64 (2.1.28+dfsg1-11ubuntu2.1) over (2.1.28+dfsg1-11ubuntu2)…
+Preparing to unpack …/libsasl2-modules_2.1.28+dfsg1-11ubuntu2.1_amd64.deb…
+Unpacking libsasl2-modules:amd64 (2.1.28+dfsg1-11ubuntu2.1) over (2.1.28+dfsg1-11ubuntu2)…
+Preparing to unpack …/libsasl2-modules-gssapi-mit_2.1.28+dfsg1-11ubuntu2.1_amd64.deb…
+Unpacking libsasl2-modules-gssapi-mit:amd64 (2.1.28+dfsg1-11ubuntu2.1) over (2.1.28+dfsg1-11ubuntu2)…
+Setting up libsasl2-modules:amd64 (2.1.28+dfsg1-11ubuntu2.1)…
+Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg1-11ubuntu2.1)…
+Setting up libsasl2-2:amd64 (2.1.28+dfsg1-11ubuntu2.1)…
+Setting up libsasl2-modules-gssapi-mit:amd64 (2.1.28+dfsg1-11ubuntu2.1)…
+Processing triggers for man-db (2.13.1-1build1)…
+Processing triggers for libc-bin (2.44-1ubuntu2.1)…
+Log ended: 2026-12-03  18:36:26
+
+Log started: 2026-12-03  18:36:27
+Preconfiguring packages ...
+Preconfiguring packages ...
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195705 files and directories currently installed.)
+Preparing to unpack …/nginx_1.30.4-7ubuntu1.3_amd64.deb…
+Unpacking nginx (1.30.4-7ubuntu1.3) over (1.30.4-7ubuntu1.1)…
+Preparing to unpack …/nginx-common_1.30.4-7ubuntu1.3_all.deb…
+Unpacking nginx-common (1.30.4-7ubuntu1.3) over (1.30.4-7ubuntu1.1)…
+Setting up nginx-common (1.30.4-7ubuntu1.3)…
+Setting up nginx (1.30.4-7ubuntu1.3)…
+ * Upgrading binary nginx
+   ...done.
+Processing triggers for man-db (2.13.1-1build1)…
+Processing triggers for ufw (0.36.2-10)…
+Log ended: 2026-12-03  18:36:32
+
+Log started: 2026-12-03  18:36:33
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195705 files and directories currently installed.)
+Preparing to unpack …/libgpgme45_2.1.2-1ubuntu0.1_amd64.deb…
+Unpacking libgpgme45:amd64 (2.1.2-1ubuntu0.1) over (2.1.2-1)…
+Setting up libgpgme45:amd64 (2.1.2-1ubuntu0.1)…
+Processing triggers for libc-bin (2.44-1ubuntu2.1)…
+Log ended: 2026-12-03  18:36:35
+
+Log started: 2026-12-03  18:36:35
+Preconfiguring packages ...
+Preconfiguring packages ...
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195705 files and directories currently installed.)
+Preparing to unpack …/cloud-init-base_26.2-0ubuntu3~26.10.1_all.deb…
+Unpacking cloud-init-base (26.2-0ubuntu3~26.10.1) over (26.2-0ubuntu2)…
+Preparing to unpack …/cloud-init_26.2-0ubuntu3~26.10.1_all.deb…
+Unpacking cloud-init (26.2-0ubuntu3~26.10.1) over (26.2-0ubuntu2)…
+Setting up cloud-init-base (26.2-0ubuntu3~26.10.1)…
+Encountered debconf setting for cloud-init-base/datasources.
+Setting up cloud-init (26.2-0ubuntu3~26.10.1)…
+Processing triggers for man-db (2.13.1-1build1)…
+Processing triggers for rsyslog (8.2608.0-4ubuntu3.1)…
+Log ended: 2026-12-03  18:36:40
+
+Log started: 2026-12-03  18:36:41
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195705 files and directories currently installed.)
+Preparing to unpack …/libspeex1_1.2.1-3ubuntu0.26.10.1_amd64.deb…
+Unpacking libspeex1:amd64 (1.2.1-3ubuntu0.26.10.1) over (1.2.1-3build1)…
+Setting up libspeex1:amd64 (1.2.1-3ubuntu0.26.10.1)…
+Processing triggers for libc-bin (2.44-1ubuntu2.1)…
+Log ended: 2026-12-03  18:36:43
+
+Log started: 2026-12-03  18:36:44
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195705 files and directories currently installed.)
+Preparing to unpack …/libsndfile1_1.2.2-4ubuntu0.26.10.1_amd64.deb…
+Unpacking libsndfile1:amd64 (1.2.2-4ubuntu0.26.10.1) over (1.2.2-4)…
+Setting up libsndfile1:amd64 (1.2.2-4ubuntu0.26.10.1)…
+Processing triggers for libc-bin (2.44-1ubuntu2.1)…
+Log ended: 2026-12-03  18:36:46
+
+Log started: 2026-12-03  18:36:47
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195705 files and directories currently installed.)
+Preparing to unpack …/python3-pil_12.3.0-1ubuntu2.1_amd64.deb…
+Unpacking python3-pil:amd64 (12.3.0-1ubuntu2.1) over (12.3.0-1ubuntu1)…
+Setting up python3-pil:amd64 (12.3.0-1ubuntu2.1)…
+Log ended: 2026-12-03  18:36:49
+
+Log started: 2026-12-03  18:36:50
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 195705 files and directories currently installed.)
+Preparing to unpack …/rsync_3.5.2+ds1-2ubuntu0.26.10.1_amd64.deb…
+Unpacking rsync (3.5.2+ds1-2ubuntu0.26.10.1) over (3.5.0+ds1-2)…
+Setting up rsync (3.5.2+ds1-2ubuntu0.26.10.1)…
+rsync.service is a disabled or a static unit not running, not starting it.
+Processing triggers for man-db (2.13.1-1build1)…
+Log ended: 2026-12-03  18:36:54
+

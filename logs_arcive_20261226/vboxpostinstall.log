@@ -1,0 +1,9 @@
+******************************************************************************
+** VirtualBox Unattended Guest Installation - Late installation actions
+** Date:    Sat, 31 Oct 2026 12:52:22 +0000
+** Started: /root/vboxpostinstall.sh --direct
+** binding cdrom into jail: already done
+******************************************************************************
+** Date:            Sat, 31 Oct 2026 12:52:23 +0000
+** Final exit code: 0
+******************************************************************************

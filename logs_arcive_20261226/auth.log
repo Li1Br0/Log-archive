@@ -1,0 +1,401 @@
+2026-12-20T14:42:16.894900+00:00 Linux sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T14:45:01.317108+00:00 Linux CRON[126395]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T14:50:01.246311+00:00 Linux CRON[152946]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T14:55:01.249400+00:00 Linux CRON[182583]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T15:00:01.268890+00:00 Linux CRON[214686]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T15:05:01.264834+00:00 Linux CRON[249203]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T15:10:01.273603+00:00 Linux CRON[286633]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T15:15:01.274805+00:00 Linux CRON[326493]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T15:17:01.275832+00:00 Linux CRON[343467]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-20T15:17:01.282329+00:00 Linux CRON[343467]: pam_unix(cron:session): session closed for user root
+2026-12-20T15:20:01.298376+00:00 Linux CRON[368819]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T15:25:01.306832+00:00 Linux CRON[414171]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T15:30:01.302741+00:00 Linux CRON[462056]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-20T15:30:01.303511+00:00 Linux CRON[462057]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T15:30:01.306132+00:00 Linux CRON[462056]: pam_unix(cron:session): session closed for user root
+2026-12-20T15:35:01.348396+00:00 Linux CRON[512478]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T15:40:01.323248+00:00 Linux CRON[565429]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T15:45:01.324041+00:00 Linux CRON[620885]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T15:50:01.329816+00:00 Linux CRON[679998]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T15:55:01.343794+00:00 Linux CRON[742015]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-20T15:55:25.404628+00:00 Linux systemd-logind[1266]: poweroff requested from client PID 5863 ('gnome-session-s') (unit user@1000.service)...
+2026-12-20T15:55:25.409016+00:00 Linux systemd-logind[1266]: The system will power off now!
+2026-12-20T15:55:25.527952+00:00 Linux systemd-logind[1266]: System is powering down.
+2026-12-20T15:55:25.593995+00:00 Linux gdm-password]: pam_unix(gdm-password:session): session closed for user vboxuser
+2026-12-20T15:55:26.107547+00:00 Linux systemd-logind[1266]: Session 3 logged out. Waiting for processes to exit.
+2026-12-21T18:29:18.098256+00:00 Linux systemd-logind[1294]: New seat seat0.
+2026-12-21T18:29:18.098317+00:00 Linux systemd-logind[1294]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-21T18:29:18.098323+00:00 Linux systemd-logind[1294]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-12-21T18:29:18.098327+00:00 Linux systemd-logind[1294]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-12-21T18:29:21.648475+00:00 Linux sshd[1598]: Server listening on 0.0.0.0 port 22.
+2026-12-21T18:29:21.648600+00:00 Linux sshd[1598]: Server listening on :: port 22.
+2026-12-21T18:29:30.295278+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm-greeter(uid=60578) by (uid=0)
+2026-12-21T18:29:39.200301+00:00 Linux systemd-logind[1294]: New session 'c1' of user 'gdm-greeter' with class 'greeter' and type 'wayland'.
+2026-12-21T18:29:40.380237+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user gdm-greeter(uid=60578) by gdm-greeter(uid=0)
+2026-12-21T18:29:40.382911+00:00 Linux systemd-logind[1294]: New session '1' of user 'gdm-greeter' with class 'manager-early' and type 'unspecified'.
+2026-12-21T18:30:09.853957+00:00 Linux CRON[2665]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-21T18:30:09.854611+00:00 Linux CRON[2666]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-21T18:30:09.878577+00:00 Linux CRON[2665]: pam_unix(cron:session): session closed for user root
+2026-12-21T18:30:10.225278+00:00 Linux gdm-password]: gkr-pam: unable to locate daemon control file
+2026-12-21T18:30:10.225346+00:00 Linux gdm-password]: gkr-pam: stashed password to try later in open session
+2026-12-21T18:30:10.258115+00:00 Linux gdm-password]: pam_unix(gdm-password:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-21T18:30:10.292293+00:00 Linux systemd-logind[1294]: New session '4' of user 'vboxuser' with class 'user' and type 'wayland'.
+2026-12-21T18:30:10.373713+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-21T18:30:10.376009+00:00 Linux systemd-logind[1294]: New session '5' of user 'vboxuser' with class 'manager' and type 'unspecified'.
+2026-12-21T18:30:10.907346+00:00 Linux gnome-keyring-daemon[2752]: keyring was in an invalid or unrecognized format: /home/vboxuser/.local/share/keyrings/default.keyring
+2026-12-21T18:30:11.011940+00:00 Linux gdm-password]: gkr-pam: unlocked login keyring
+2026-12-21T18:30:20.309113+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm-greeter
+2026-12-21T18:30:20.329690+00:00 Linux systemd-logind[1294]: Session c1 logged out. Waiting for processes to exit.
+2026-12-21T18:30:20.342387+00:00 Linux systemd-logind[1294]: Removed session c1.
+2026-12-21T18:30:28.614359+00:00 Linux pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-21T18:30:28.618943+00:00 Linux pkexec[4100]: vboxuser: Executing command [USER=root] [TTY=unknown] [CWD=/home/vboxuser] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-12-21T18:30:30.640854+00:00 Linux systemd-logind[1294]: Removed session 1.
+2026-12-21T18:30:30.641242+00:00 Linux (sd-pam): pam_unix(systemd-user:session): session closed for user gdm-greeter
+2026-12-21T18:35:01.192802+00:00 Linux CRON[8022]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-21T18:40:01.261821+00:00 Linux CRON[13964]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-21T18:45:01.240096+00:00 Linux CRON[22169]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T18:17:13.592626+00:00 Linux systemd-logind[1288]: New seat seat0.
+2026-12-22T18:17:13.592635+00:00 Linux systemd-logind[1288]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-22T18:17:13.592644+00:00 Linux systemd-logind[1288]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-12-22T18:17:13.592649+00:00 Linux systemd-logind[1288]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-12-22T18:17:17.824763+00:00 Linux sshd[1519]: Server listening on 0.0.0.0 port 22.
+2026-12-22T18:17:17.825040+00:00 Linux sshd[1519]: Server listening on :: port 22.
+2026-12-22T18:17:23.241898+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm-greeter(uid=60578) by (uid=0)
+2026-12-22T18:17:23.577431+00:00 Linux systemd-logind[1288]: New session 'c1' of user 'gdm-greeter' with class 'greeter' and type 'wayland'.
+2026-12-22T18:17:23.722245+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user gdm-greeter(uid=60578) by gdm-greeter(uid=0)
+2026-12-22T18:17:23.725437+00:00 Linux systemd-logind[1288]: New session '1' of user 'gdm-greeter' with class 'manager-early' and type 'unspecified'.
+2026-12-22T18:18:47.495232+00:00 Linux gdm-password]: gkr-pam: unable to locate daemon control file
+2026-12-22T18:18:47.495457+00:00 Linux gdm-password]: gkr-pam: stashed password to try later in open session
+2026-12-22T18:18:47.544463+00:00 Linux gdm-password]: pam_unix(gdm-password:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T18:18:47.561195+00:00 Linux systemd-logind[1288]: New session '2' of user 'vboxuser' with class 'user' and type 'wayland'.
+2026-12-22T18:18:47.623005+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T18:18:47.625072+00:00 Linux systemd-logind[1288]: New session '3' of user 'vboxuser' with class 'manager' and type 'unspecified'.
+2026-12-22T18:18:48.098709+00:00 Linux gnome-keyring-daemon[2683]: keyring was in an invalid or unrecognized format: /home/vboxuser/.local/share/keyrings/default.keyring
+2026-12-22T18:18:48.185774+00:00 Linux gdm-password]: gkr-pam: unlocked login keyring
+2026-12-22T18:18:55.867154+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm-greeter
+2026-12-22T18:18:55.877467+00:00 Linux systemd-logind[1288]: Session c1 logged out. Waiting for processes to exit.
+2026-12-22T18:18:55.884658+00:00 Linux systemd-logind[1288]: Removed session c1.
+2026-12-22T18:19:03.169606+00:00 Linux pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-22T18:19:03.172560+00:00 Linux pkexec[3824]: vboxuser: Executing command [USER=root] [TTY=unknown] [CWD=/home/vboxuser] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-12-22T18:19:06.036659+00:00 Linux (sd-pam): pam_unix(systemd-user:session): session closed for user gdm-greeter
+2026-12-22T18:19:06.037003+00:00 Linux systemd-logind[1288]: Removed session 1.
+2026-12-22T18:20:01.267993+00:00 Linux CRON[4281]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T18:25:01.357536+00:00 Linux CRON[9203]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T18:30:01.359226+00:00 Linux CRON[14836]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T18:30:01.364566+00:00 Linux CRON[14835]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-22T18:30:01.367871+00:00 Linux CRON[14835]: pam_unix(cron:session): session closed for user root
+2026-12-22T18:35:01.449324+00:00 Linux CRON[22802]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T18:40:01.671518+00:00 Linux CRON[32533]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T18:40:24.513065+00:00 Linux gdm-password]: gkr-pam: unlocked login keyring
+2026-12-22T18:45:01.788787+00:00 Linux CRON[46403]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T18:50:01.995478+00:00 Linux CRON[62768]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T18:55:01.814925+00:00 Linux CRON[81389]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T19:00:01.820773+00:00 Linux CRON[102792]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T19:05:01.854137+00:00 Linux CRON[127138]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T19:10:01.838504+00:00 Linux CRON[153792]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T19:15:01.839160+00:00 Linux CRON[182872]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T19:17:01.841249+00:00 Linux CRON[195569]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-22T19:17:01.871731+00:00 Linux CRON[195569]: pam_unix(cron:session): session closed for user root
+2026-12-22T19:20:01.891040+00:00 Linux CRON[214648]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T19:25:01.895298+00:00 Linux CRON[249012]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T19:30:01.940476+00:00 Linux CRON[285892]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-22T19:30:01.960537+00:00 Linux CRON[285893]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T19:30:01.960671+00:00 Linux CRON[285892]: pam_unix(cron:session): session closed for user root
+2026-12-22T19:35:01.697272+00:00 Linux CRON[325079]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-22T19:40:01.952914+00:00 Linux CRON[363502]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T18:11:16.672731+00:00 Linux systemd-logind[1287]: New seat seat0.
+2026-12-23T18:11:16.672821+00:00 Linux systemd-logind[1287]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-23T18:11:16.672833+00:00 Linux systemd-logind[1287]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-12-23T18:11:16.672858+00:00 Linux systemd-logind[1287]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-12-23T18:11:23.975619+00:00 Linux sshd[1573]: Server listening on 0.0.0.0 port 22.
+2026-12-23T18:11:23.975778+00:00 Linux sshd[1573]: Server listening on :: port 22.
+2026-12-23T18:11:29.745409+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm-greeter(uid=60578) by (uid=0)
+2026-12-23T18:11:29.993490+00:00 Linux systemd-logind[1287]: New session 'c1' of user 'gdm-greeter' with class 'greeter' and type 'wayland'.
+2026-12-23T18:11:30.525687+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user gdm-greeter(uid=60578) by gdm-greeter(uid=0)
+2026-12-23T18:11:30.528110+00:00 Linux systemd-logind[1287]: New session '1' of user 'gdm-greeter' with class 'manager-early' and type 'unspecified'.
+2026-12-23T18:12:38.553124+00:00 Linux gdm-password]: gkr-pam: unable to locate daemon control file
+2026-12-23T18:12:38.553378+00:00 Linux gdm-password]: gkr-pam: stashed password to try later in open session
+2026-12-23T18:12:38.589077+00:00 Linux gdm-password]: pam_unix(gdm-password:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T18:12:38.604317+00:00 Linux systemd-logind[1287]: New session '2' of user 'vboxuser' with class 'user' and type 'wayland'.
+2026-12-23T18:12:38.688452+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T18:12:38.691197+00:00 Linux systemd-logind[1287]: New session '3' of user 'vboxuser' with class 'manager' and type 'unspecified'.
+2026-12-23T18:12:39.370883+00:00 Linux gnome-keyring-daemon[2664]: keyring was in an invalid or unrecognized format: /home/vboxuser/.local/share/keyrings/default.keyring
+2026-12-23T18:12:39.455144+00:00 Linux gdm-password]: gkr-pam: unlocked login keyring
+2026-12-23T18:12:49.044477+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm-greeter
+2026-12-23T18:12:49.058501+00:00 Linux systemd-logind[1287]: Session c1 logged out. Waiting for processes to exit.
+2026-12-23T18:12:49.062706+00:00 Linux systemd-logind[1287]: Removed session c1.
+2026-12-23T18:12:58.316453+00:00 Linux pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-23T18:12:58.319164+00:00 Linux pkexec[4079]: vboxuser: Executing command [USER=root] [TTY=unknown] [CWD=/home/vboxuser] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-12-23T18:12:59.697009+00:00 Linux systemd-logind[1287]: Removed session 1.
+2026-12-23T18:15:01.723162+00:00 Linux CRON[5548]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T18:17:02.086937+00:00 Linux CRON[6821]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T18:17:02.114184+00:00 Linux CRON[6821]: pam_unix(cron:session): session closed for user root
+2026-12-23T18:20:01.227838+00:00 Linux CRON[7970]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T18:25:01.284231+00:00 Linux CRON[12069]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T18:30:01.308674+00:00 Linux CRON[18000]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T18:30:01.310205+00:00 Linux CRON[18001]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T18:30:01.311960+00:00 Linux CRON[18000]: pam_unix(cron:session): session closed for user root
+2026-12-23T18:35:01.523736+00:00 Linux CRON[27082]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T18:40:01.546285+00:00 Linux CRON[38420]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T18:45:01.842979+00:00 Linux CRON[52114]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T18:50:01.331305+00:00 Linux CRON[67825]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T18:55:01.835900+00:00 Linux CRON[86443]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T18:57:58.200080+00:00 Linux gdm-password]: gkr-pam: unlocked login keyring
+2026-12-23T19:00:01.903259+00:00 Linux CRON[108524]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T19:05:01.164519+00:00 Linux CRON[132561]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T19:10:01.693435+00:00 Linux CRON[158332]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T19:15:01.515073+00:00 Linux CRON[186251]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T19:17:01.525079+00:00 Linux CRON[198508]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T19:17:01.531432+00:00 Linux CRON[198508]: pam_unix(cron:session): session closed for user root
+2026-12-23T19:17:24.060319+00:00 Linux gdm-password]: gkr-pam: unlocked login keyring
+2026-12-23T19:20:01.945967+00:00 Linux CRON[219617]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-23T19:25:01.591820+00:00 Linux CRON[257209]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T19:30:31.912777+00:00 Linux systemd-logind[1291]: New seat seat0.
+2026-12-24T19:30:31.912788+00:00 Linux systemd-logind[1291]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-24T19:30:31.912792+00:00 Linux systemd-logind[1291]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-12-24T19:30:31.912795+00:00 Linux systemd-logind[1291]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-12-24T19:30:35.875618+00:00 Linux sshd[1513]: Server listening on 0.0.0.0 port 22.
+2026-12-24T19:30:35.875879+00:00 Linux sshd[1513]: Server listening on :: port 22.
+                                                                                                                                                                    2026-12-24T19:32:45.957420+00:00 Linux systemd-logind[1283]: New seat seat0.
+2026-12-24T19:32:45.957472+00:00 Linux systemd-logind[1283]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-24T19:32:45.957480+00:00 Linux systemd-logind[1283]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-12-24T19:32:45.957485+00:00 Linux systemd-logind[1283]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-12-24T19:32:51.958789+00:00 Linux sshd[1544]: Server listening on 0.0.0.0 port 22.
+2026-12-24T19:32:51.960213+00:00 Linux sshd[1544]: Server listening on :: port 22.
+2026-12-24T19:33:14.083953+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm-greeter(uid=60578) by (uid=0)
+2026-12-24T19:33:14.624858+00:00 Linux systemd-logind[1283]: New session 'c1' of user 'gdm-greeter' with class 'greeter' and type 'wayland'.
+2026-12-24T19:33:14.995896+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user gdm-greeter(uid=60578) by gdm-greeter(uid=0)
+2026-12-24T19:33:14.998442+00:00 Linux systemd-logind[1283]: New session '1' of user 'gdm-greeter' with class 'manager-early' and type 'unspecified'.
+2026-12-24T19:33:40.328420+00:00 Linux gdm-password]: gkr-pam: unable to locate daemon control file
+2026-12-24T19:33:40.328713+00:00 Linux gdm-password]: gkr-pam: stashed password to try later in open session
+2026-12-24T19:33:40.364922+00:00 Linux gdm-password]: pam_unix(gdm-password:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T19:33:40.382142+00:00 Linux systemd-logind[1283]: New session '2' of user 'vboxuser' with class 'user' and type 'wayland'.
+2026-12-24T19:33:40.459565+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T19:33:40.462690+00:00 Linux systemd-logind[1283]: New session '3' of user 'vboxuser' with class 'manager' and type 'unspecified'.
+2026-12-24T19:33:40.999796+00:00 Linux gnome-keyring-daemon[2622]: keyring was in an invalid or unrecognized format: /home/vboxuser/.local/share/keyrings/default.keyring
+2026-12-24T19:33:41.107060+00:00 Linux gdm-password]: gkr-pam: unlocked login keyring
+2026-12-24T19:33:51.234657+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm-greeter
+2026-12-24T19:33:51.243492+00:00 Linux systemd-logind[1283]: Session c1 logged out. Waiting for processes to exit.
+2026-12-24T19:33:51.252593+00:00 Linux systemd-logind[1283]: Removed session c1.
+2026-12-24T19:34:00.651366+00:00 Linux pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-24T19:34:00.654877+00:00 Linux pkexec[3844]: vboxuser: Executing command [USER=root] [TTY=unknown] [CWD=/home/vboxuser] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-12-24T19:34:01.487607+00:00 Linux systemd-logind[1283]: Removed session 1.
+2026-12-24T19:34:01.488577+00:00 Linux (sd-pam): pam_unix(systemd-user:session): session closed for user gdm-greeter
+2026-12-24T19:35:01.774403+00:00 Linux CRON[5281]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T19:40:01.773832+00:00 Linux CRON[8453]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T19:45:01.976421+00:00 Linux CRON[13077]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T19:50:01.731604+00:00 Linux CRON[20535]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T19:55:01.469878+00:00 Linux CRON[29735]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T20:00:01.203086+00:00 Linux CRON[41494]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T20:05:01.337642+00:00 Linux CRON[56810]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T20:10:01.366684+00:00 Linux CRON[75337]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T20:15:01.377801+00:00 Linux CRON[96262]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T20:17:01.374395+00:00 Linux CRON[105713]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-24T20:17:01.399972+00:00 Linux CRON[105713]: pam_unix(cron:session): session closed for user root
+2026-12-24T20:20:01.431345+00:00 Linux CRON[119703]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T20:25:01.429212+00:00 Linux CRON[145648]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T20:30:01.449085+00:00 Linux CRON[173912]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-24T20:30:01.458307+00:00 Linux CRON[173912]: pam_unix(cron:session): session closed for user root
+2026-12-24T20:30:01.458758+00:00 Linux CRON[173914]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T20:35:01.076831+00:00 Linux CRON[187254]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T20:40:01.093776+00:00 Linux CRON[220720]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T20:45:01.112451+00:00 Linux CRON[256598]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T20:50:01.129498+00:00 Linux CRON[295192]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-24T20:56:41.250892+00:00 Linux CRON[331035]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T09:44:12.176842+00:00 Linux systemd-logind[1260]: New seat seat0.
+2026-12-25T09:44:12.176848+00:00 Linux systemd-logind[1260]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-25T09:44:12.176852+00:00 Linux systemd-logind[1260]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-12-25T09:44:12.176855+00:00 Linux systemd-logind[1260]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-12-25T09:44:17.370942+00:00 Linux sshd[1501]: Server listening on 0.0.0.0 port 22.
+2026-12-25T09:44:17.371808+00:00 Linux sshd[1501]: Server listening on :: port 22.
+2026-12-25T09:44:25.259978+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm-greeter(uid=60578) by (uid=0)
+2026-12-25T09:44:25.611974+00:00 Linux systemd-logind[1260]: New session 'c1' of user 'gdm-greeter' with class 'greeter' and type 'wayland'.
+2026-12-25T09:44:25.837449+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user gdm-greeter(uid=60578) by gdm-greeter(uid=0)
+2026-12-25T09:44:25.839863+00:00 Linux systemd-logind[1260]: New session '1' of user 'gdm-greeter' with class 'manager-early' and type 'unspecified'.
+2026-12-25T09:45:17.936860+00:00 Linux CRON[2570]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T09:46:17.951967+00:00 Linux gdm-password]: gkr-pam: unable to locate daemon control file
+2026-12-25T09:46:17.952227+00:00 Linux gdm-password]: gkr-pam: stashed password to try later in open session
+2026-12-25T09:46:17.977005+00:00 Linux gdm-password]: pam_unix(gdm-password:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T09:46:17.990294+00:00 Linux systemd-logind[1260]: New session '3' of user 'vboxuser' with class 'user' and type 'wayland'.
+2026-12-25T09:46:18.051283+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T09:46:18.054740+00:00 Linux systemd-logind[1260]: New session '4' of user 'vboxuser' with class 'manager' and type 'unspecified'.
+2026-12-25T09:46:18.511254+00:00 Linux gnome-keyring-daemon[3346]: keyring was in an invalid or unrecognized format: /home/vboxuser/.local/share/keyrings/default.keyring
+2026-12-25T09:46:18.615922+00:00 Linux gdm-password]: gkr-pam: unlocked login keyring
+2026-12-25T09:46:27.518394+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm-greeter
+2026-12-25T09:46:27.526904+00:00 Linux systemd-logind[1260]: Session c1 logged out. Waiting for processes to exit.
+2026-12-25T09:46:27.538408+00:00 Linux systemd-logind[1260]: Removed session c1.
+2026-12-25T09:46:28.919495+00:00 Linux pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-25T09:46:28.921113+00:00 Linux pkexec[4535]: vboxuser: Executing command [USER=root] [TTY=unknown] [CWD=/home/vboxuser] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-12-25T09:46:37.956318+00:00 Linux systemd-logind[1260]: Removed session 1.
+2026-12-25T09:46:37.956634+00:00 Linux (sd-pam): pam_unix(systemd-user:session): session closed for user gdm-greeter
+2026-12-25T09:50:01.937706+00:00 Linux CRON[8154]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T09:55:01.964454+00:00 Linux CRON[13882]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T10:00:01.948933+00:00 Linux CRON[21896]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T10:03:26.514272+00:00 Linux gdm-password]: gkr-pam: unlocked login keyring
+2026-12-25T10:05:01.974013+00:00 Linux CRON[33432]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T10:10:01.964221+00:00 Linux CRON[47173]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T10:15:01.983212+00:00 Linux CRON[63260]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T10:17:01.972135+00:00 Linux CRON[70680]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-25T10:17:02.001937+00:00 Linux CRON[70680]: pam_unix(cron:session): session closed for user root
+2026-12-25T10:20:01.015127+00:00 Linux CRON[81763]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T10:25:01.016870+00:00 Linux CRON[103334]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T10:30:01.022571+00:00 Linux CRON[127404]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-25T10:30:01.023352+00:00 Linux CRON[127405]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T10:30:01.024461+00:00 Linux CRON[127404]: pam_unix(cron:session): session closed for user root
+2026-12-25T10:35:01.038347+00:00 Linux CRON[153996]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T10:36:45.917106+00:00 Linux gdm-password]: pam_unix(gdm-password:auth): conversation failed
+2026-12-25T13:29:44.389744+00:00 Linux systemd-logind[1283]: New seat seat0.
+2026-12-25T13:29:44.389762+00:00 Linux systemd-logind[1283]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-25T13:29:44.389765+00:00 Linux systemd-logind[1283]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-12-25T13:29:44.389768+00:00 Linux systemd-logind[1283]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-12-25T13:29:50.321214+00:00 Linux sshd[1545]: Server listening on 0.0.0.0 port 22.
+2026-12-25T13:29:50.321810+00:00 Linux sshd[1545]: Server listening on :: port 22.
+2026-12-25T13:29:56.093752+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm-greeter(uid=60578) by (uid=0)
+2026-12-25T13:29:57.148712+00:00 Linux systemd-logind[1283]: New session 'c1' of user 'gdm-greeter' with class 'greeter' and type 'wayland'.
+2026-12-25T13:29:57.486190+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user gdm-greeter(uid=60578) by gdm-greeter(uid=0)
+2026-12-25T13:29:57.489318+00:00 Linux systemd-logind[1283]: New session '1' of user 'gdm-greeter' with class 'manager-early' and type 'unspecified'.
+2026-12-25T13:30:18.464528+00:00 Linux CRON[1816]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T13:30:18.464815+00:00 Linux CRON[1815]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-25T13:30:18.504092+00:00 Linux CRON[1815]: pam_unix(cron:session): session closed for user root
+2026-12-25T13:30:49.190426+00:00 Linux gdm-password]: gkr-pam: unable to locate daemon control file
+2026-12-25T13:30:49.191153+00:00 Linux gdm-password]: gkr-pam: stashed password to try later in open session
+2026-12-25T13:30:49.235614+00:00 Linux gdm-password]: pam_unix(gdm-password:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T13:30:49.256068+00:00 Linux systemd-logind[1283]: New session '4' of user 'vboxuser' with class 'user' and type 'wayland'.
+2026-12-25T13:30:49.354273+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T13:30:49.356316+00:00 Linux systemd-logind[1283]: New session '5' of user 'vboxuser' with class 'manager' and type 'unspecified'.
+2026-12-25T13:30:49.803185+00:00 Linux gnome-keyring-daemon[2942]: keyring was in an invalid or unrecognized format: /home/vboxuser/.local/share/keyrings/default.keyring
+2026-12-25T13:30:49.892178+00:00 Linux gdm-password]: gkr-pam: unlocked login keyring
+2026-12-25T13:30:57.867498+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm-greeter
+2026-12-25T13:30:57.885348+00:00 Linux systemd-logind[1283]: Session c1 logged out. Waiting for processes to exit.
+2026-12-25T13:30:57.906445+00:00 Linux systemd-logind[1283]: Removed session c1.
+2026-12-25T13:31:06.352521+00:00 Linux pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-25T13:31:06.355372+00:00 Linux pkexec[4334]: vboxuser: Executing command [USER=root] [TTY=unknown] [CWD=/home/vboxuser] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-12-25T13:31:08.169018+00:00 Linux systemd-logind[1283]: Removed session 1.
+2026-12-25T13:31:08.169248+00:00 Linux (sd-pam): pam_unix(systemd-user:session): session closed for user gdm-greeter
+2026-12-25T13:35:01.061457+00:00 Linux CRON[7473]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T13:40:01.140911+00:00 Linux CRON[13551]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T13:45:01.484080+00:00 Linux CRON[21415]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T13:50:01.496585+00:00 Linux CRON[32209]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T13:52:00.108239+00:00 Linux sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-25T13:52:00.108810+00:00 Linux sudo: vboxuser : TTY=/dev/pts/1 ; PWD=/home/vboxuser ; USER=root ; COMMAND=/usr/bin/apt instal zhs
+2026-12-25T13:52:00.155105+00:00 Linux sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T13:52:01.540967+00:00 Linux sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-25T13:52:01.541159+00:00 Linux sudo: vboxuser : TTY=/dev/pts/1 ; PWD=/home/vboxuser ; USER=root ; COMMAND=/usr/bin/apt instal zhs
+2026-12-25T13:52:01.557627+00:00 Linux sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T13:52:06.290632+00:00 Linux sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-25T13:52:06.292086+00:00 Linux sudo: vboxuser : TTY=/dev/pts/1 ; PWD=/home/vboxuser ; USER=root ; COMMAND=/usr/bin/apt instal zhs
+2026-12-25T13:52:06.307574+00:00 Linux sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T13:52:17.375795+00:00 Linux sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-25T13:52:17.376600+00:00 Linux sudo: vboxuser : TTY=/dev/pts/1 ; PWD=/home/vboxuser ; USER=root ; COMMAND=/usr/bin/apt instal Zsh
+2026-12-25T13:52:17.393261+00:00 Linux sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T13:52:21.776893+00:00 Linux sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-25T13:52:21.777100+00:00 Linux sudo: vboxuser : TTY=/dev/pts/1 ; PWD=/home/vboxuser ; USER=root ; COMMAND=/usr/bin/apt install Zsh
+2026-12-25T13:52:22.579185+00:00 Linux sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T13:52:33.430290+00:00 Linux sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-25T13:52:33.430983+00:00 Linux sudo: vboxuser : TTY=/dev/pts/1 ; PWD=/home/vboxuser ; USER=root ; COMMAND=/usr/bin/apt install zsh
+2026-12-25T13:52:55.509271+00:00 Linux sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T13:54:59.561618+00:00 Linux pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-25T13:54:59.562937+00:00 Linux pkexec[47009]: vboxuser: Executing command [USER=root] [TTY=unknown] [CWD=/home/vboxuser] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-12-25T13:55:01.498980+00:00 Linux CRON[47123]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T13:55:18.843077+00:00 Linux sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-25T13:55:18.890996+00:00 Linux sudo: vboxuser : TTY=/dev/pts/1 ; PWD=/home/vboxuser ; USER=root ; COMMAND=/usr/bin/chsh -s /usr/bin/zsh vboxuser
+2026-12-25T13:55:19.032646+00:00 Linux chsh[48295]: changed user 'vboxuser' shell to '/usr/bin/zsh'
+2026-12-25T13:55:19.034324+00:00 Linux sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T14:00:01.832324+00:00 Linux CRON[66690]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T14:01:43.548950+00:00 Linux gnome-keyring-daemon[2942]: keyring was in an invalid or unrecognized format: /home/vboxuser/.local/share/keyrings/default.keyring
+2026-12-25T14:05:01.807398+00:00 Linux CRON[88042]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T14:10:01.559262+00:00 Linux CRON[115269]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T14:15:01.585166+00:00 Linux CRON[142070]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T14:17:01.593504+00:00 Linux CRON[152672]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-25T14:17:01.694838+00:00 Linux CRON[152672]: pam_unix(cron:session): session closed for user root
+2026-12-25T14:20:01.727254+00:00 Linux CRON[170225]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T14:25:01.719710+00:00 Linux CRON[204234]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T14:30:02.203516+00:00 Linux CRON[236201]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-25T14:30:02.204427+00:00 Linux CRON[236202]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T14:30:02.206562+00:00 Linux CRON[236201]: pam_unix(cron:session): session closed for user root
+2026-12-25T14:35:01.223047+00:00 Linux CRON[270774]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T14:40:01.260635+00:00 Linux CRON[307745]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T14:42:10.670719+00:00 Linux sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-25T14:42:10.720389+00:00 Linux sudo: vboxuser : TTY=/dev/pts/0 ; PWD=/home/vboxuser/git/projects/expense ; USER=root ; COMMAND=/usr/bin/chmod 755 scpirt.sh.save
+2026-12-25T14:42:10.720521+00:00 Linux sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T14:45:01.265863+00:00 Linux CRON[347671]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T19:36:57.126881+00:00 Linux systemd-logind[1286]: New seat seat0.
+2026-12-25T19:36:57.127185+00:00 Linux systemd-logind[1286]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-25T19:36:57.127189+00:00 Linux systemd-logind[1286]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-12-25T19:36:57.127197+00:00 Linux systemd-logind[1286]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-12-25T19:37:02.058990+00:00 Linux sshd[1519]: Server listening on 0.0.0.0 port 22.
+2026-12-25T19:37:02.073236+00:00 Linux sshd[1519]: Server listening on :: port 22.
+2026-12-25T19:37:10.523160+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm-greeter(uid=60578) by (uid=0)
+2026-12-25T19:37:10.688109+00:00 Linux systemd-logind[1286]: New session 'c1' of user 'gdm-greeter' with class 'greeter' and type 'wayland'.
+2026-12-25T19:37:10.939942+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user gdm-greeter(uid=60578) by gdm-greeter(uid=0)
+2026-12-25T19:37:10.942716+00:00 Linux systemd-logind[1286]: New session '1' of user 'gdm-greeter' with class 'manager-early' and type 'unspecified'.
+2026-12-25T19:39:50.406132+00:00 Linux gdm-password]: gkr-pam: unable to locate daemon control file
+2026-12-25T19:39:50.406504+00:00 Linux gdm-password]: gkr-pam: stashed password to try later in open session
+2026-12-25T19:39:50.455162+00:00 Linux gdm-password]: pam_unix(gdm-password:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T19:39:50.468659+00:00 Linux systemd-logind[1286]: New session '2' of user 'vboxuser' with class 'user' and type 'wayland'.
+2026-12-25T19:39:50.529953+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T19:39:50.532442+00:00 Linux systemd-logind[1286]: New session '3' of user 'vboxuser' with class 'manager' and type 'unspecified'.
+2026-12-25T19:39:50.944357+00:00 Linux gnome-keyring-daemon[2695]: keyring was in an invalid or unrecognized format: /home/vboxuser/.local/share/keyrings/default.keyring
+2026-12-25T19:39:51.021174+00:00 Linux gdm-password]: gkr-pam: unlocked login keyring
+2026-12-25T19:39:59.037342+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm-greeter
+2026-12-25T19:39:59.056126+00:00 Linux systemd-logind[1286]: Session c1 logged out. Waiting for processes to exit.
+2026-12-25T19:39:59.060273+00:00 Linux systemd-logind[1286]: Removed session c1.
+2026-12-25T19:40:01.839928+00:00 Linux CRON[3827]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T19:40:07.413612+00:00 Linux pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-25T19:40:07.415824+00:00 Linux pkexec[3953]: vboxuser: Executing command [USER=root] [TTY=unknown] [CWD=/home/vboxuser] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-12-25T19:40:09.192018+00:00 Linux systemd-logind[1286]: Removed session 1.
+2026-12-25T19:40:09.193032+00:00 Linux (sd-pam): pam_unix(systemd-user:session): session closed for user gdm-greeter
+2026-12-25T19:45:01.854270+00:00 Linux CRON[7805]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T19:50:01.058664+00:00 Linux CRON[13173]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T19:55:01.059220+00:00 Linux CRON[21463]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T20:00:01.308135+00:00 Linux CRON[32300]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T20:05:01.484661+00:00 Linux CRON[47078]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T20:10:01.092477+00:00 Linux CRON[63477]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T20:15:01.097724+00:00 Linux CRON[82488]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T20:17:01.099974+00:00 Linux CRON[91072]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-25T20:17:01.171668+00:00 Linux CRON[91072]: pam_unix(cron:session): session closed for user root
+2026-12-25T20:20:01.224986+00:00 Linux CRON[103882]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T20:25:01.334352+00:00 Linux CRON[127684]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T20:30:01.291851+00:00 Linux CRON[154534]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-25T20:30:01.406695+00:00 Linux CRON[154535]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T20:30:01.525608+00:00 Linux CRON[154534]: pam_unix(cron:session): session closed for user root
+2026-12-25T20:35:01.611513+00:00 Linux CRON[184490]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T20:40:01.670264+00:00 Linux CRON[216316]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T20:45:01.682168+00:00 Linux CRON[252815]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T20:50:01.926189+00:00 Linux CRON[290355]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-25T20:50:22.216655+00:00 Linux sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-25T20:50:22.243248+00:00 Linux sudo: vboxuser : TTY=/dev/pts/1 ; PWD=/home/vboxuser/git/projects/expense ; USER=root ; COMMAND=/home/vboxuser/git/projects/expense/scpirt.sh.save 
+2026-12-25T20:50:24.653187+00:00 Linux sudo: pam_unix(sudo:session): session closed for user root
+2026-12-25T20:50:39.311841+00:00 Linux sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-25T20:50:39.312109+00:00 Linux sudo: vboxuser : TTY=/dev/pts/1 ; PWD=/home/vboxuser/git/projects/expense ; USER=root ; COMMAND=/home/vboxuser/git/projects/expense/scpirt.sh.save 
+2026-12-25T20:50:42.678012+00:00 Linux sudo: pam_unix(sudo:session): session closed for user root
+2026-12-26T13:00:49.356237+00:00 Linux systemd-logind[1269]: New seat seat0.
+2026-12-26T13:00:49.356558+00:00 Linux systemd-logind[1269]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-26T13:00:49.356562+00:00 Linux systemd-logind[1269]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-12-26T13:00:49.356577+00:00 Linux systemd-logind[1269]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-12-26T13:00:54.762690+00:00 Linux sshd[1598]: Server listening on 0.0.0.0 port 22.
+2026-12-26T13:00:54.763258+00:00 Linux sshd[1598]: Server listening on :: port 22.
+2026-12-26T13:01:07.022132+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm-greeter(uid=60578) by (uid=0)
+2026-12-26T13:01:07.684502+00:00 Linux systemd-logind[1269]: New session 'c1' of user 'gdm-greeter' with class 'greeter' and type 'wayland'.
+2026-12-26T13:01:08.186250+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user gdm-greeter(uid=60578) by gdm-greeter(uid=0)
+2026-12-26T13:01:08.190530+00:00 Linux systemd-logind[1269]: New session '1' of user 'gdm-greeter' with class 'manager-early' and type 'unspecified'.
+2026-12-26T13:01:40.115645+00:00 Linux gdm-password]: gkr-pam: unable to locate daemon control file
+2026-12-26T13:01:40.115783+00:00 Linux gdm-password]: gkr-pam: stashed password to try later in open session
+2026-12-26T13:01:40.160799+00:00 Linux gdm-password]: pam_unix(gdm-password:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-26T13:01:40.175401+00:00 Linux systemd-logind[1269]: New session '2' of user 'vboxuser' with class 'user' and type 'wayland'.
+2026-12-26T13:01:40.249807+00:00 Linux (systemd): pam_unix(systemd-user:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-26T13:01:40.252254+00:00 Linux systemd-logind[1269]: New session '3' of user 'vboxuser' with class 'manager' and type 'unspecified'.
+2026-12-26T13:01:40.684515+00:00 Linux gnome-keyring-daemon[2736]: keyring was in an invalid or unrecognized format: /home/vboxuser/.local/share/keyrings/default.keyring
+2026-12-26T13:01:40.712196+00:00 Linux gdm-password]: gkr-pam: unlocked login keyring
+2026-12-26T13:01:48.497731+00:00 Linux gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm-greeter
+2026-12-26T13:01:48.518887+00:00 Linux systemd-logind[1269]: Session c1 logged out. Waiting for processes to exit.
+2026-12-26T13:01:48.536388+00:00 Linux systemd-logind[1269]: Removed session c1.
+2026-12-26T13:01:56.829690+00:00 Linux pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-12-26T13:01:56.833656+00:00 Linux pkexec[3925]: vboxuser: Executing command [USER=root] [TTY=unknown] [CWD=/home/vboxuser] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-12-26T13:01:59.616459+00:00 Linux systemd-logind[1269]: Removed session 1.
+2026-12-26T13:01:59.624469+00:00 Linux (sd-pam): pam_unix(systemd-user:session): session closed for user gdm-greeter
+2026-12-26T13:05:02.702369+00:00 Linux CRON[4432]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-26T13:10:01.682528+00:00 Linux CRON[8188]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-26T13:15:01.719360+00:00 Linux CRON[13953]: pam_unix(cron:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-12-26T13:17:01.688275+00:00 Linux CRON[17291]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-26T13:17:01.716206+00:00 Linux CRON[17291]: pam_unix(cron:session): session closed for user root

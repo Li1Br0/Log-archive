@@ -1,0 +1,13 @@
+localhost - - [25/Dec/2026:10:32:37 +0000] "POST / HTTP/1.1" 200 357 Create-Printer-Subscriptions successful-ok
+localhost - - [25/Dec/2026:10:32:37 +0000] "POST / HTTP/1.1" 200 176 Create-Printer-Subscriptions successful-ok
+localhost - - [25/Dec/2026:13:30:17 +0000] "POST / HTTP/1.1" 200 357 Create-Printer-Subscriptions successful-ok
+localhost - - [25/Dec/2026:13:30:17 +0000] "POST / HTTP/1.1" 200 176 Create-Printer-Subscriptions successful-ok
+localhost - - [25/Dec/2026:13:30:53 +0000] "POST / HTTP/1.1" 200 364 Create-Printer-Subscriptions successful-ok
+localhost - - [25/Dec/2026:14:29:14 +0000] "POST / HTTP/1.1" 200 187 Renew-Subscription successful-ok
+localhost - - [25/Dec/2026:19:37:31 +0000] "POST / HTTP/1.1" 200 357 Create-Printer-Subscriptions successful-ok
+localhost - - [25/Dec/2026:19:37:31 +0000] "POST / HTTP/1.1" 200 176 Create-Printer-Subscriptions successful-ok
+localhost - - [25/Dec/2026:19:39:54 +0000] "POST / HTTP/1.1" 200 364 Create-Printer-Subscriptions successful-ok
+localhost - - [25/Dec/2026:20:38:14 +0000] "POST / HTTP/1.1" 200 187 Renew-Subscription successful-ok
+localhost - - [26/Dec/2026:13:01:10 +0000] "POST / HTTP/1.1" 200 357 Create-Printer-Subscriptions successful-ok
+localhost - - [26/Dec/2026:13:01:11 +0000] "POST / HTTP/1.1" 200 176 Create-Printer-Subscriptions successful-ok
+localhost - - [26/Dec/2026:13:01:44 +0000] "POST / HTTP/1.1" 200 364 Create-Printer-Subscriptions successful-ok
