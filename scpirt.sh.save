@@ -1,0 +1,15 @@
+#!/bin/bash
+
+# Получение директории с логами
+ 
+read -r -p "Путь к архиву: " dir
+current_dir="$PWD"
+
+if [[ -e "$dir" ]]; then
+  cd "$dir" && tar -czf "$current_dir"/logs_arcive_$(date +%Y%m%d).tar.gz *
+else 
+ echo "Пути нет"
+fi
+
+
+
